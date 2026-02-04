@@ -1,3 +1,5 @@
+import ImagenTaller from '../assets/LCDP.jpg'
+
 const About = () => (
   <section id="nosotros" className="py-24 bg-slate-900 scroll-reveal">
     <div className="container mx-auto px-6">
@@ -9,12 +11,10 @@ const About = () => (
           <div className="absolute -top-4 -left-4 w-24 h-24 border-t-4 border-l-4 border-yellow-400 z-0 transition-all duration-500 group-hover:-top-2 group-hover:-left-2"></div>
           
           <div className="relative z-10 overflow-hidden rounded-sm shadow-2xl border border-slate-800">
-            <img 
-              // Si tu foto local LCDP.jpeg está en la carpeta public, la ruta correcta es "/LCDP.jpeg" (sin el /public)
-              src="/public/LCDP.jpg" 
+            <img
+              src={ImagenTaller}
               alt="Taller Profesional La Casa del Parabrisa"
-              className="w-full h-[400px] object-cover grayscale hover:grayscale-0 hover:scale-105 transition-all duration-700 ease-in-out"
-            />
+              className="w-full h-[400px] object-cover grayscale hover:grayscale-0 hover:scale-105 transition-all duration-700 ease-in-out"/>
             {/* Overlay sutil amarillo al pasar el mouse */}
             <div className="absolute inset-0 bg-yellow-400/5 opacity-0 group-hover:opacity-100 transition-opacity pointer-events-none"></div>
           </div>

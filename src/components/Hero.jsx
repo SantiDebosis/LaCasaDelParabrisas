@@ -1,11 +1,12 @@
 import { MessageCircle } from 'lucide-react';
+import ImageTall from '../assets/imghero.avif'
 
 const Hero = () => (
   <section id="inicio" className="relative h-screen flex items-center justify-center overflow-hidden bg-slate-950">
     <div className="absolute inset-0 z-0">
       <div className="absolute inset-0 bg-gradient-to-r from-slate-950 via-slate-950/70 to-transparent z-10" />
-      <img 
-        src="https://images.unsplash.com/photo-1619767886558-efdc259cde1a?auto=format&fit=crop&q=80&w=1920" 
+      <img
+        src={ImageTall}
         alt="Auto Moderno Dark"
         className="w-full h-full object-cover opacity-60"
       />
